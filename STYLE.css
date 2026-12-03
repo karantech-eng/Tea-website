@@ -1,0 +1,210 @@
+•⁠  ⁠{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #17152e;
+    color: white;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    border: 1px solid #75eaff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #75eaff;
+    color: #17152e;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #ba5a5a;
+    min-height: 400px;
+    text-align: center;
+    padding: 75px 20px;
+    color: white;
+}
+
+.welcome {
+    font-size: 17px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #8df5ff;
+    text-shadow: 0 0 12px #4ad9ff;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 25px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #17152e;
+    color: #8df5ff;
+    padding: 12px 25px;
+    border: 2px solid #8df5ff;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #8df5ff;
+    color: #17152e;
+}
+
+/* About Section */
+.about {
+    background-color: #e5faff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.about h2,
+.menu h2,
+.reviews h2,
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #17152e;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 28px;
+    color: #444;
+}
+
+/* Menu Section */
+.menu {
+    background-color: #fff1e8;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.menu-card {
+    background-color: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.menu-card h3 {
+    color: #9b4b32;
+    margin-bottom: 15px;
+}
+
+.menu-card p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.menu-card h4 {
+    color: #17152e;
+    font-size: 22px;
+}
+
+/* Reviews */
+.reviews {
+    text-align: center;
+    background-color: #e5faff;
+    padding: 45px 20px;
+}
+
+.reviews p {
+    margin: 15px;
+    color: #555;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    background-color: #d9a5b5;
+    padding: 45px 20px;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #17152e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 10px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
